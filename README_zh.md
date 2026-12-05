@@ -14,6 +14,8 @@
 
 > 橙皮书系列 · 花叔 著 · 中文版 v261020（2026 年 10 月）· 英文版 v2.0.1（2026 年 5 月）
 
+> 📖 **在线网页版阅读（支持目录跳转、章节检索与移动端排版）**：[在 huasheng.ai 免费阅读全书 →](https://www.huasheng.ai/orange-books/codex/?utm_source=github&utm_medium=readme&utm_campaign=codex-orange-book)
+
 OpenAI Codex 的完整实战手册。Codex 现在是一个 ChatGPT 账号、六个入口：CLI、ChatGPT 桌面 App、云端、IDE 扩展、浏览器扩展、手机。中文版 10 月修订基于 Codex CLI 0.163.0 真机实测，配 24 张实测截图，从安装登录到第一个任务一步一图。
 
 作者从未手写过一行代码，却用 AI 做出了 App Store 付费榜第一的产品、出版了 8 本技术书、运营着 30 万粉丝的自媒体矩阵。

@@ -14,6 +14,8 @@
 
 > Orange Book Series by HuaShu (花叔) · v2.0.1 (May 2026) · Available in **English** and **Chinese**
 
+> 📖 **Read Online (Official Web Edition, Chinese — TOC navigation, chapter search & mobile layout):** [Read free on huasheng.ai →](https://www.huasheng.ai/orange-books/codex/?utm_source=github&utm_medium=readme&utm_campaign=codex-orange-book)
+
 The definitive guide to OpenAI Codex — covering all **five forms**: CLI, Desktop App, Cloud, IDE Extension, and the new Chrome Extension, plus the mobile companion shipped on May 14. From installation to shipping products, this book takes you from zero to building independently in a week.
 
 Written by someone who has never written a single line of code by hand, yet built an App Store #1 paid app, published 8 technical books, and runs a 300K-follower content operation — all powered by AI.
